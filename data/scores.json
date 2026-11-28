@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T14:41:31.958Z",
+  "updatedAt": "2026-11-28T23:03:39.180Z",
   "season": "2026",
-  "scorersReturned": 154,
+  "scorersReturned": 157,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -27,7 +27,7 @@
     "nicolasjackson": {
       "name": "Nicolas Jackson",
       "goals": 6,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -66,6 +66,13 @@
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
+    "dominiccalvertlewin": {
+      "name": "Dominic Calvert-Lewin",
+      "goals": 5,
+      "playedMatches": 12,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
+    },
     "keanelewispotter": {
       "name": "Keane Lewis-Potter",
       "goals": 4,
@@ -80,12 +87,12 @@
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
-    "dominiccalvertlewin": {
-      "name": "Dominic Calvert-Lewin",
+    "kevinschade": {
+      "name": "Kevin Schade",
       "goals": 4,
       "playedMatches": 12,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
+      "teamId": 402,
+      "teamName": "Brentford FC"
     },
     "brunofernandes": {
       "name": "Bruno Fernandes",
@@ -136,6 +143,13 @@
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
+    "emersonn": {
+      "name": "Emersonn",
+      "goals": 3,
+      "playedMatches": 12,
+      "teamId": 349,
+      "teamName": "Ipswich Town FC"
+    },
     "kiernandewsburyhall": {
       "name": "Kiernan Dewsbury Hall",
       "goals": 3,
@@ -185,12 +199,12 @@
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
-    "kevinschade": {
-      "name": "Kevin Schade",
+    "leifdavis": {
+      "name": "Leif Davis",
       "goals": 3,
       "playedMatches": 12,
-      "teamId": 402,
-      "teamName": "Brentford FC"
+      "teamId": 349,
+      "teamName": "Ipswich Town FC"
     },
     "harveybarnes": {
       "name": "Harvey Barnes",
@@ -212,6 +226,13 @@
       "playedMatches": 11,
       "teamId": 351,
       "teamName": "Nottingham Forest FC"
+    },
+    "alysson": {
+      "name": "Alysson",
+      "goals": 3,
+      "playedMatches": 11,
+      "teamId": 58,
+      "teamName": "Aston Villa FC"
     },
     "mohamedbelloumi": {
       "name": "Mohamed Belloumi",
@@ -255,17 +276,10 @@
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
-    "emersonn": {
-      "name": "Emersonn",
-      "goals": 2,
-      "playedMatches": 11,
-      "teamId": 349,
-      "teamName": "Ipswich Town FC"
-    },
     "jackclarke": {
       "name": "Jack Clarke",
       "goals": 2,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -318,13 +332,6 @@
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
-    "leifdavis": {
-      "name": "Leif Davis",
-      "goals": 2,
-      "playedMatches": 11,
-      "teamId": 349,
-      "teamName": "Ipswich Town FC"
-    },
     "jaydenbogle": {
       "name": "Jayden Bogle",
       "goals": 2,
@@ -349,16 +356,9 @@
     "zianflemming": {
       "name": "Zian Flemming",
       "goals": 2,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
-    },
-    "alysson": {
-      "name": "Alysson",
-      "goals": 2,
-      "playedMatches": 10,
-      "teamId": 58,
-      "teamName": "Aston Villa FC"
     },
     "igorjesus": {
       "name": "Igor Jesus",
@@ -398,7 +398,7 @@
     "johanmanzambi": {
       "name": "Johan Manzambi",
       "goals": 2,
-      "playedMatches": 8,
+      "playedMatches": 9,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -426,9 +426,16 @@
     "johnmcginn": {
       "name": "John McGinn",
       "goals": 2,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 58,
       "teamName": "Aston Villa FC"
+    },
+    "kristofferajer": {
+      "name": "Kristoffer Ajer",
+      "goals": 2,
+      "playedMatches": 12,
+      "teamId": 402,
+      "teamName": "Brentford FC"
     },
     "dominicsolanke": {
       "name": "Dominic Solanke",
@@ -461,7 +468,7 @@
     "julioenciso": {
       "name": "Julio Enciso",
       "goals": 2,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -492,6 +499,20 @@
       "playedMatches": 11,
       "teamId": 64,
       "teamName": "Liverpool FC"
+    },
+    "seanlongstaff": {
+      "name": "Sean Longstaff",
+      "goals": 2,
+      "playedMatches": 12,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
+    },
+    "callumwilson": {
+      "name": "Callum Wilson",
+      "goals": 2,
+      "playedMatches": 12,
+      "teamId": 402,
+      "teamName": "Brentford FC"
     },
     "semiajayi": {
       "name": "Semi Ajayi",
@@ -601,7 +622,7 @@
     "chubaakpom": {
       "name": "Chuba Akpom",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -685,7 +706,7 @@
     "emilianobuendia": {
       "name": "Emiliano Buendía",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -769,14 +790,14 @@
     "abdoulouattara": {
       "name": "Abdoul Ouattara",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
     "daraoshea": {
       "name": "Dara O'Shea",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -784,13 +805,6 @@
       "name": "Yegor Yarmolyuk",
       "goals": 1,
       "playedMatches": 9,
-      "teamId": 402,
-      "teamName": "Brentford FC"
-    },
-    "kristofferajer": {
-      "name": "Kristoffer Ajer",
-      "goals": 1,
-      "playedMatches": 12,
       "teamId": 402,
       "teamName": "Brentford FC"
     },
@@ -867,7 +881,7 @@
     "daizenmaeda": {
       "name": "Daizen Maeda",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -958,7 +972,7 @@
     "florentino": {
       "name": "Florentino",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -1021,7 +1035,7 @@
     "leongoretzka": {
       "name": "Leon Goretzka",
       "goals": 1,
-      "playedMatches": 5,
+      "playedMatches": 6,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -1080,6 +1094,13 @@
       "playedMatches": 11,
       "teamId": 64,
       "teamName": "Liverpool FC"
+    },
+    "joaogomes": {
+      "name": "João Gomes",
+      "goals": 1,
+      "playedMatches": 9,
+      "teamId": 58,
+      "teamName": "Aston Villa FC"
     }
   },
   "teams": {
@@ -1090,8 +1111,8 @@
     },
     "58": {
       "name": "Aston Villa FC",
-      "playedGames": 11,
-      "gamesRemaining": 27
+      "playedGames": 12,
+      "gamesRemaining": 26
     },
     "61": {
       "name": "Chelsea FC",
@@ -1120,8 +1141,8 @@
     },
     "66": {
       "name": "Manchester United FC",
-      "playedGames": 11,
-      "gamesRemaining": 27
+      "playedGames": 12,
+      "gamesRemaining": 26
     },
     "67": {
       "name": "Newcastle United FC",
@@ -1145,13 +1166,13 @@
     },
     "341": {
       "name": "Leeds United FC",
-      "playedGames": 11,
-      "gamesRemaining": 27
+      "playedGames": 12,
+      "gamesRemaining": 26
     },
     "349": {
       "name": "Ipswich Town FC",
-      "playedGames": 11,
-      "gamesRemaining": 27
+      "playedGames": 12,
+      "gamesRemaining": 26
     },
     "351": {
       "name": "Nottingham Forest FC",
@@ -1170,8 +1191,8 @@
     },
     "402": {
       "name": "Brentford FC",
-      "playedGames": 11,
-      "gamesRemaining": 27
+      "playedGames": 12,
+      "gamesRemaining": 26
     },
     "1044": {
       "name": "AFC Bournemouth",
@@ -1180,8 +1201,8 @@
     },
     "1076": {
       "name": "Coventry City FC",
-      "playedGames": 11,
-      "gamesRemaining": 27
+      "playedGames": 12,
+      "gamesRemaining": 26
     }
   },
   "recentGoals": [
