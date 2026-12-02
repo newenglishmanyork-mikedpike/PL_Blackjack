@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T08:01:59.745Z",
+  "updatedAt": "2026-12-02T09:40:34.178Z",
   "season": "2026",
-  "scorersReturned": 161,
+  "scorersReturned": 162,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -153,7 +153,7 @@
     "emersonn": {
       "name": "Emersonn",
       "goals": 3,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -216,7 +216,7 @@
     "leifdavis": {
       "name": "Leif Davis",
       "goals": 3,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -286,7 +286,7 @@
     "jackrudoni": {
       "name": "Jack Rudoni",
       "goals": 3,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
@@ -314,7 +314,7 @@
     "jackclarke": {
       "name": "Jack Clarke",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -377,7 +377,7 @@
     "zianflemming": {
       "name": "Zian Flemming",
       "goals": 2,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -489,14 +489,14 @@
     "julioenciso": {
       "name": "Julio Enciso",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
     "tatsuhirosakamoto": {
       "name": "Tatsuhiro Sakamoto",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
@@ -527,6 +527,13 @@
       "playedMatches": 12,
       "teamId": 402,
       "teamName": "Brentford FC"
+    },
+    "brandonthomasasante": {
+      "name": "Brandon Thomas-Asante",
+      "goals": 2,
+      "playedMatches": 13,
+      "teamId": 1076,
+      "teamName": "Coventry City FC"
     },
     "semiajayi": {
       "name": "Semi Ajayi",
@@ -636,7 +643,7 @@
     "chubaakpom": {
       "name": "Chuba Akpom",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -755,7 +762,7 @@
     "jaydasilva": {
       "name": "Jay Dasilva",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
@@ -797,14 +804,14 @@
     "abdoulouattara": {
       "name": "Abdoul Ouattara",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
     "daraoshea": {
       "name": "Dara O'Shea",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -846,7 +853,7 @@
     "sidikicherif": {
       "name": "Sidiki Cherif",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
@@ -860,14 +867,14 @@
     "ellissimms": {
       "name": "Ellis Simms",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
     "stephenmfuni": {
       "name": "Stephen Mfuni",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
@@ -888,7 +895,7 @@
     "daizenmaeda": {
       "name": "Daizen Maeda",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -972,7 +979,7 @@
     "florentino": {
       "name": "Florentino",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
@@ -993,7 +1000,7 @@
     "yanngboho": {
       "name": "Yann Gboho",
       "goals": 1,
-      "playedMatches": 7,
+      "playedMatches": 8,
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
@@ -1199,8 +1206,8 @@
     },
     "349": {
       "name": "Ipswich Town FC",
-      "playedGames": 12,
-      "gamesRemaining": 26
+      "playedGames": 13,
+      "gamesRemaining": 25
     },
     "351": {
       "name": "Nottingham Forest FC",
@@ -1229,8 +1236,8 @@
     },
     "1076": {
       "name": "Coventry City FC",
-      "playedGames": 12,
-      "gamesRemaining": 26
+      "playedGames": 13,
+      "gamesRemaining": 25
     }
   },
   "recentGoals": [
