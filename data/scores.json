@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T14:02:33.908Z",
+  "updatedAt": "2026-12-04T09:21:22.459Z",
   "season": "2026",
-  "scorersReturned": 170,
+  "scorersReturned": 171,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -135,6 +135,13 @@
       "playedMatches": 12,
       "teamId": 341,
       "teamName": "Leeds United FC"
+    },
+    "rodrigomuniz": {
+      "name": "Rodrigo Muniz",
+      "goals": 4,
+      "playedMatches": 13,
+      "teamId": 63,
+      "teamName": "Fulham FC"
     },
     "bukayosaka": {
       "name": "Bukayo Saka",
@@ -304,13 +311,6 @@
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
-    "rodrigomuniz": {
-      "name": "Rodrigo Muniz",
-      "goals": 3,
-      "playedMatches": 12,
-      "teamId": 63,
-      "teamName": "Fulham FC"
-    },
     "florianwirtz": {
       "name": "Florian Wirtz",
       "goals": 3,
@@ -356,7 +356,7 @@
     "joshuaking": {
       "name": "Joshua King",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -440,7 +440,7 @@
     "janpaulvanhecke": {
       "name": "Jan Paul van Hecke",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -475,7 +475,7 @@
     "dominicsolanke": {
       "name": "Dominic Solanke",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -622,7 +622,7 @@
     "gonzalogarcia": {
       "name": "Gonzalo García",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -685,7 +685,7 @@
     "cesarpalacios": {
       "name": "César Palacios",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -755,7 +755,7 @@
     "conorgallagher": {
       "name": "Conor Gallagher",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -818,7 +818,7 @@
     "ryansessegnon": {
       "name": "Ryan Sessegnon",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -902,7 +902,7 @@
     "alexiwobi": {
       "name": "Alex Iwobi",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -923,7 +923,7 @@
     "omarmarmoush": {
       "name": "Omar Marmoush",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1007,7 +1007,7 @@
     "archiegray": {
       "name": "Archie Gray",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1091,7 +1091,7 @@
     "lucawilliamsbarnett": {
       "name": "Luca Williams-Barnett",
       "goals": 1,
-      "playedMatches": 7,
+      "playedMatches": 8,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1192,6 +1192,13 @@
       "playedMatches": 7,
       "teamId": 66,
       "teamName": "Manchester United FC"
+    },
+    "lucasbergvall": {
+      "name": "Lucas Bergvall",
+      "goals": 1,
+      "playedMatches": 8,
+      "teamId": 73,
+      "teamName": "Tottenham Hotspur FC"
     }
   },
   "teams": {
@@ -1217,8 +1224,8 @@
     },
     "63": {
       "name": "Fulham FC",
-      "playedGames": 12,
-      "gamesRemaining": 26
+      "playedGames": 13,
+      "gamesRemaining": 25
     },
     "64": {
       "name": "Liverpool FC",
@@ -1247,8 +1254,8 @@
     },
     "73": {
       "name": "Tottenham Hotspur FC",
-      "playedGames": 12,
-      "gamesRemaining": 26
+      "playedGames": 13,
+      "gamesRemaining": 25
     },
     "322": {
       "name": "Hull City AFC",
