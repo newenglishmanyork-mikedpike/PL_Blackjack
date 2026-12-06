@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T04:41:11.883Z",
+  "updatedAt": "2026-12-06T14:49:25.693Z",
   "season": "2026",
-  "scorersReturned": 174,
+  "scorersReturned": 175,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -9,6 +9,13 @@
       "playedMatches": 14,
       "teamId": 65,
       "teamName": "Manchester City FC"
+    },
+    "thiernobarry": {
+      "name": "Thierno Barry",
+      "goals": 7,
+      "playedMatches": 14,
+      "teamId": 62,
+      "teamName": "Everton FC"
     },
     "alexanderisak": {
       "name": "Alexander Isak",
@@ -24,13 +31,6 @@
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
-    "thiernobarry": {
-      "name": "Thierno Barry",
-      "goals": 6,
-      "playedMatches": 13,
-      "teamId": 62,
-      "teamName": "Everton FC"
-    },
     "marcustavernier": {
       "name": "Marcus Tavernier",
       "goals": 6,
@@ -41,7 +41,7 @@
     "harveybarnes": {
       "name": "Harvey Barnes",
       "goals": 6,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -160,7 +160,7 @@
     "rodrigomuniz": {
       "name": "Rodrigo Muniz",
       "goals": 4,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -195,7 +195,7 @@
     "kiernandewsburyhall": {
       "name": "Kiernan Dewsbury Hall",
       "goals": 3,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -370,21 +370,21 @@
     "anthonyelanga": {
       "name": "Anthony Elanga",
       "goals": 2,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
     "joewillock": {
       "name": "Joe Willock",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
     "joshuaking": {
       "name": "Joshua King",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -398,7 +398,7 @@
     "wilsonisidor": {
       "name": "Wilson Isidor",
       "goals": 2,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 71,
       "teamName": "Sunderland AFC"
     },
@@ -615,7 +615,7 @@
     "nilsonangulo": {
       "name": "Nilson Angulo",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 71,
       "teamName": "Sunderland AFC"
     },
@@ -657,7 +657,7 @@
     "gonzalogarcia": {
       "name": "Gonzalo García",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -685,7 +685,7 @@
     "yoanewissa": {
       "name": "Yoane Wissa",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -706,7 +706,7 @@
     "jacobramsey": {
       "name": "Jacob Ramsey",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -720,7 +720,7 @@
     "cesarpalacios": {
       "name": "César Palacios",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -734,7 +734,7 @@
     "tyriquegeorge": {
       "name": "Tyrique George",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -748,7 +748,7 @@
     "ainsleymaitlandniles": {
       "name": "Ainsley Maitland-Niles",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -804,7 +804,7 @@
     "lewishall": {
       "name": "Lewis Hall",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -846,7 +846,7 @@
     "ryansessegnon": {
       "name": "Ryan Sessegnon",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -909,7 +909,7 @@
     "svenbotman": {
       "name": "Sven Botman",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -930,7 +930,7 @@
     "alexiwobi": {
       "name": "Alex Iwobi",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 63,
       "teamName": "Fulham FC"
     },
@@ -1000,7 +1000,7 @@
     "williamosula": {
       "name": "William Osula",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -1042,7 +1042,7 @@
     "jacobmurphy": {
       "name": "Jacob Murphy",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -1119,7 +1119,7 @@
     "malickthiaw": {
       "name": "Malick Thiaw",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
@@ -1182,7 +1182,7 @@
     "jakeobrien": {
       "name": "Jake O'Brien",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1220,6 +1220,13 @@
       "playedMatches": 12,
       "teamId": 58,
       "teamName": "Aston Villa FC"
+    },
+    "hugolarsson": {
+      "name": "Hugo Larsson",
+      "goals": 1,
+      "playedMatches": 11,
+      "teamId": 63,
+      "teamName": "Fulham FC"
     }
   },
   "teams": {
@@ -1240,13 +1247,13 @@
     },
     "62": {
       "name": "Everton FC",
-      "playedGames": 13,
-      "gamesRemaining": 25
+      "playedGames": 14,
+      "gamesRemaining": 24
     },
     "63": {
       "name": "Fulham FC",
-      "playedGames": 13,
-      "gamesRemaining": 25
+      "playedGames": 14,
+      "gamesRemaining": 24
     },
     "64": {
       "name": "Liverpool FC",
@@ -1265,13 +1272,13 @@
     },
     "67": {
       "name": "Newcastle United FC",
-      "playedGames": 13,
-      "gamesRemaining": 25
+      "playedGames": 14,
+      "gamesRemaining": 24
     },
     "71": {
       "name": "Sunderland AFC",
-      "playedGames": 13,
-      "gamesRemaining": 25
+      "playedGames": 14,
+      "gamesRemaining": 24
     },
     "73": {
       "name": "Tottenham Hotspur FC",
