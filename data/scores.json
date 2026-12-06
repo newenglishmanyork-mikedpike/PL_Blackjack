@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T14:49:25.693Z",
+  "updatedAt": "2026-12-06T23:42:49.888Z",
   "season": "2026",
-  "scorersReturned": 175,
+  "scorersReturned": 178,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -97,9 +97,16 @@
     "kaihavertz": {
       "name": "Kai Havertz",
       "goals": 4,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 57,
       "teamName": "Arsenal FC"
+    },
+    "kiernandewsburyhall": {
+      "name": "Kiernan Dewsbury Hall",
+      "goals": 4,
+      "playedMatches": 14,
+      "teamId": 62,
+      "teamName": "Everton FC"
     },
     "keanelewispotter": {
       "name": "Keane Lewis-Potter",
@@ -181,7 +188,7 @@
     "martinodegaard": {
       "name": "Martin Ødegaard",
       "goals": 3,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
@@ -191,13 +198,6 @@
       "playedMatches": 14,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
-    },
-    "kiernandewsburyhall": {
-      "name": "Kiernan Dewsbury Hall",
-      "goals": 3,
-      "playedMatches": 14,
-      "teamId": 62,
-      "teamName": "Everton FC"
     },
     "vitalyjanelt": {
       "name": "Vitaly Janelt",
@@ -335,7 +335,7 @@
     "jamesmaddison": {
       "name": "James Maddison",
       "goals": 3,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -440,7 +440,7 @@
     "brunoguimaraes": {
       "name": "Bruno Guimarães",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
@@ -461,7 +461,7 @@
     "janpaulvanhecke": {
       "name": "Jan Paul van Hecke",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -496,7 +496,7 @@
     "dominicsolanke": {
       "name": "Dominic Solanke",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -510,7 +510,7 @@
     "nonimadueke": {
       "name": "Noni Madueke",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
@@ -520,6 +520,13 @@
       "playedMatches": 14,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
+    },
+    "gabrielmagalhaes": {
+      "name": "Gabriel Magalhães",
+      "goals": 2,
+      "playedMatches": 14,
+      "teamId": 57,
+      "teamName": "Arsenal FC"
     },
     "dangoouattara": {
       "name": "Dango Ouattara",
@@ -552,7 +559,7 @@
     "eberechieze": {
       "name": "Eberechi Eze",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
@@ -790,7 +797,7 @@
     "conorgallagher": {
       "name": "Conor Gallagher",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -832,7 +839,7 @@
     "riccardocalafiori": {
       "name": "Riccardo Calafiori",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
@@ -951,7 +958,7 @@
     "omarmarmoush": {
       "name": "Omar Marmoush",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -971,13 +978,6 @@
     },
     "ezrikonsa": {
       "name": "Ezri Konsa",
-      "goals": 1,
-      "playedMatches": 12,
-      "teamId": 57,
-      "teamName": "Arsenal FC"
-    },
-    "gabrielmagalhaes": {
-      "name": "Gabriel Magalhães",
       "goals": 1,
       "playedMatches": 13,
       "teamId": 57,
@@ -1028,7 +1028,7 @@
     "archiegray": {
       "name": "Archie Gray",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1112,7 +1112,7 @@
     "lucawilliamsbarnett": {
       "name": "Luca Williams-Barnett",
       "goals": 1,
-      "playedMatches": 8,
+      "playedMatches": 9,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1154,7 +1154,7 @@
     "jurrientimber": {
       "name": "Jurrien Timber",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 57,
       "teamName": "Arsenal FC"
     },
@@ -1196,7 +1196,7 @@
     "lucasbergvall": {
       "name": "Lucas Bergvall",
       "goals": 1,
-      "playedMatches": 8,
+      "playedMatches": 9,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1221,19 +1221,40 @@
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
+    "traihume": {
+      "name": "Trai Hume",
+      "goals": 1,
+      "playedMatches": 14,
+      "teamId": 71,
+      "teamName": "Sunderland AFC"
+    },
     "hugolarsson": {
       "name": "Hugo Larsson",
       "goals": 1,
       "playedMatches": 11,
       "teamId": 63,
       "teamName": "Fulham FC"
+    },
+    "kennytete": {
+      "name": "Kenny Tete",
+      "goals": 1,
+      "playedMatches": 11,
+      "teamId": 63,
+      "teamName": "Fulham FC"
+    },
+    "mohammedkudus": {
+      "name": "Mohammed Kudus",
+      "goals": 1,
+      "playedMatches": 13,
+      "teamId": 73,
+      "teamName": "Tottenham Hotspur FC"
     }
   },
   "teams": {
     "57": {
       "name": "Arsenal FC",
-      "playedGames": 13,
-      "gamesRemaining": 25
+      "playedGames": 14,
+      "gamesRemaining": 24
     },
     "58": {
       "name": "Aston Villa FC",
@@ -1282,8 +1303,8 @@
     },
     "73": {
       "name": "Tottenham Hotspur FC",
-      "playedGames": 13,
-      "gamesRemaining": 25
+      "playedGames": 14,
+      "gamesRemaining": 24
     },
     "322": {
       "name": "Hull City AFC",
@@ -1332,6 +1353,26 @@
     }
   },
   "recentGoals": [
+    {
+      "player": "Kiernan Dewsbury Hall",
+      "teamName": "Everton FC",
+      "delta": 1,
+      "goalsAfter": 4,
+      "opponent": "Fulham FC",
+      "isHome": true,
+      "matchDate": "2026-12-06T14:00:00Z",
+      "detectedAt": "2026-12-06T23:42:49.888Z"
+    },
+    {
+      "player": "Gabriel Magalhães",
+      "teamName": "Arsenal FC",
+      "delta": 1,
+      "goalsAfter": 2,
+      "opponent": "Tottenham Hotspur FC",
+      "isHome": false,
+      "matchDate": "2026-12-06T16:30:00Z",
+      "detectedAt": "2026-12-06T23:42:49.888Z"
+    },
     {
       "player": "Moisés Caicedo",
       "teamName": "Chelsea FC",
@@ -1431,26 +1472,6 @@
       "isHome": true,
       "matchDate": "2026-11-08T14:00:00Z",
       "detectedAt": "2026-11-08T21:26:43.214Z"
-    },
-    {
-      "player": "John McGinn",
-      "teamName": "Aston Villa FC",
-      "delta": 1,
-      "goalsAfter": 2,
-      "opponent": "Manchester United FC",
-      "isHome": false,
-      "matchDate": "2026-11-08T16:30:00Z",
-      "detectedAt": "2026-11-08T21:26:43.214Z"
-    },
-    {
-      "player": "Rayan Cherki",
-      "teamName": "Manchester City FC",
-      "delta": 1,
-      "goalsAfter": 5,
-      "opponent": "Brighton & Hove Albion FC",
-      "isHome": true,
-      "matchDate": "2026-10-31T15:00:00Z",
-      "detectedAt": "2026-11-07T21:11:13.348Z"
     }
   ]
 }
