@@ -2,7 +2,8 @@ name: Refresh scores
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    # 5pm EST daily (fixed UTC-5, not DST-adjusted — see README)
+    - cron: '0 22 * * *'
   workflow_dispatch: {}
 
 permissions:

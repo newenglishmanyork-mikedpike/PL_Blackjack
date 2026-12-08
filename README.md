@@ -15,11 +15,16 @@ automatically, no manual score entry.
   draft, so this doesn't need a login or a database.
 - `data/scores.json` — generated automatically. Don't edit it by hand.
 - `.github/workflows/refresh-scores.yml` — a GitHub Actions workflow that
-  runs every 6 hours (and can be run manually), calls the free
+  runs once a day at 5pm EST (and can be run manually), calls the free
   [football-data.org](https://www.football-data.org/) API for current
   Premier League top scorers, and commits the result to
   `data/scores.json`. Because this runs on GitHub's servers rather than in
   everyone's browser, no API key ever gets sent to visitors' browsers.
+
+  Note: the schedule is a fixed UTC-5 offset (true EST), not adjusted for
+  daylight saving — so for most of the season (before the November DST
+  change), it actually lands at 6pm Eastern local time, shifting to the
+  intended 5pm after the fall-back.
 
 ## One-time setup
 
@@ -45,7 +50,7 @@ automatically, no manual score entry.
 
 ## Refreshing scores on demand
 
-The page itself has no refresh/trigger button — the automatic 6-hourly
+The page itself has no refresh/trigger button — the automatic daily
 schedule keeps `data/scores.json` current, and if you want it sooner,
 trigger it directly from GitHub: Actions tab → "Refresh scores" → Run
 workflow (or `workflow_dispatch` via the API/CLI). The page always shows
