@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:49:43.856Z",
+  "updatedAt": "2026-12-14T23:46:52.811Z",
   "season": "2026",
   "scorersReturned": 183,
   "players": {
@@ -38,6 +38,13 @@
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
+    "olivermcburnie": {
+      "name": "Oliver McBurnie",
+      "goals": 7,
+      "playedMatches": 14,
+      "teamId": 322,
+      "teamName": "Hull City AFC"
+    },
     "marcustavernier": {
       "name": "Marcus Tavernier",
       "goals": 6,
@@ -72,13 +79,6 @@
       "playedMatches": 15,
       "teamId": 1044,
       "teamName": "AFC Bournemouth"
-    },
-    "olivermcburnie": {
-      "name": "Oliver McBurnie",
-      "goals": 6,
-      "playedMatches": 13,
-      "teamId": 322,
-      "teamName": "Hull City AFC"
     },
     "kaihavertz": {
       "name": "Kai Havertz",
@@ -174,7 +174,7 @@
     "mohamedbelloumi": {
       "name": "Mohamed Belloumi",
       "goals": 4,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -370,7 +370,7 @@
     "jamesmaddison": {
       "name": "James Maddison",
       "goals": 3,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -503,7 +503,7 @@
     "dominicsolanke": {
       "name": "Dominic Solanke",
       "goals": 2,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -629,14 +629,14 @@
     "semiajayi": {
       "name": "Semi Ajayi",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
     "nobelmendy": {
       "name": "Nobel Mendy",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -811,7 +811,7 @@
     "conorgallagher": {
       "name": "Conor Gallagher",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -832,7 +832,7 @@
     "mohamedcho": {
       "name": "Mohamed Cho",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -895,7 +895,7 @@
     "joegelhardt": {
       "name": "Joe Gelhardt",
       "goals": 1,
-      "playedMatches": 6,
+      "playedMatches": 7,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -972,7 +972,7 @@
     "omarmarmoush": {
       "name": "Omar Marmoush",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1007,7 +1007,7 @@
     "mathystel": {
       "name": "Mathys Tel",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1042,7 +1042,7 @@
     "archiegray": {
       "name": "Archie Gray",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1126,7 +1126,7 @@
     "lucawilliamsbarnett": {
       "name": "Luca Williams-Barnett",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1147,14 +1147,14 @@
     "sorbathomas": {
       "name": "Sorba Thomas",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
     "reganslater": {
       "name": "Regan Slater",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -1203,7 +1203,7 @@
     "lucasbergvall": {
       "name": "Lucas Bergvall",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1217,7 +1217,7 @@
     "lucasgournadouath": {
       "name": "Lucas Gourna-Douath",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -1252,7 +1252,7 @@
     "mohammedkudus": {
       "name": "Mohammed Kudus",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1338,13 +1338,13 @@
     },
     "73": {
       "name": "Tottenham Hotspur FC",
-      "playedGames": 14,
-      "gamesRemaining": 24
+      "playedGames": 15,
+      "gamesRemaining": 23
     },
     "322": {
       "name": "Hull City AFC",
-      "playedGames": 14,
-      "gamesRemaining": 24
+      "playedGames": 15,
+      "gamesRemaining": 23
     },
     "341": {
       "name": "Leeds United FC",
