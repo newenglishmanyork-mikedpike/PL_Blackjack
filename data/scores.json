@@ -1,14 +1,21 @@
 {
-  "updatedAt": "2026-12-19T16:11:48.609Z",
+  "updatedAt": "2026-12-19T20:40:37.354Z",
   "season": "2026",
-  "scorersReturned": 185,
+  "scorersReturned": 187,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
-      "goals": 14,
+      "goals": 15,
       "playedMatches": 16,
       "teamId": 65,
       "teamName": "Manchester City FC"
+    },
+    "dominiccalvertlewin": {
+      "name": "Dominic Calvert-Lewin",
+      "goals": 9,
+      "playedMatches": 16,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     },
     "nicolasjackson": {
       "name": "Nicolas Jackson",
@@ -34,16 +41,9 @@
     "alexanderisak": {
       "name": "Alexander Isak",
       "goals": 7,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 64,
       "teamName": "Liverpool FC"
-    },
-    "dominiccalvertlewin": {
-      "name": "Dominic Calvert-Lewin",
-      "goals": 7,
-      "playedMatches": 16,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
     },
     "olivermcburnie": {
       "name": "Oliver McBurnie",
@@ -199,6 +199,13 @@
       "teamId": 1076,
       "teamName": "Coventry City FC"
     },
+    "jamesmaddison": {
+      "name": "James Maddison",
+      "goals": 4,
+      "playedMatches": 13,
+      "teamId": 73,
+      "teamName": "Tottenham Hotspur FC"
+    },
     "rodrigomuniz": {
       "name": "Rodrigo Muniz",
       "goals": 4,
@@ -241,10 +248,17 @@
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
+    "codygakpo": {
+      "name": "Cody Gakpo",
+      "goals": 3,
+      "playedMatches": 11,
+      "teamId": 64,
+      "teamName": "Liverpool FC"
+    },
     "dominikszoboszlai": {
       "name": "Dominik Szoboszlai",
       "goals": 3,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
@@ -265,7 +279,7 @@
     "victormunoz": {
       "name": "Víctor Muñoz",
       "goals": 3,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
@@ -367,13 +381,6 @@
       "teamId": 354,
       "teamName": "Crystal Palace FC"
     },
-    "jamesmaddison": {
-      "name": "James Maddison",
-      "goals": 3,
-      "playedMatches": 12,
-      "teamId": 73,
-      "teamName": "Tottenham Hotspur FC"
-    },
     "dangoouattara": {
       "name": "Dango Ouattara",
       "goals": 3,
@@ -381,10 +388,17 @@
       "teamId": 402,
       "teamName": "Brentford FC"
     },
+    "tatsuhirosakamoto": {
+      "name": "Tatsuhiro Sakamoto",
+      "goals": 3,
+      "playedMatches": 16,
+      "teamId": 1076,
+      "teamName": "Coventry City FC"
+    },
     "florianwirtz": {
       "name": "Florian Wirtz",
       "goals": 3,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
@@ -482,7 +496,7 @@
     "janpaulvanhecke": {
       "name": "Jan Paul van Hecke",
       "goals": 2,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -517,7 +531,7 @@
     "dominicsolanke": {
       "name": "Dominic Solanke",
       "goals": 2,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -548,13 +562,6 @@
       "playedMatches": 15,
       "teamId": 57,
       "teamName": "Arsenal FC"
-    },
-    "tatsuhirosakamoto": {
-      "name": "Tatsuhiro Sakamoto",
-      "goals": 2,
-      "playedMatches": 16,
-      "teamId": 1076,
-      "teamName": "Coventry City FC"
     },
     "taiwoawoniyi": {
       "name": "Taiwo Awoniyi",
@@ -674,13 +681,6 @@
       "playedMatches": 16,
       "teamId": 65,
       "teamName": "Manchester City FC"
-    },
-    "codygakpo": {
-      "name": "Cody Gakpo",
-      "goals": 1,
-      "playedMatches": 10,
-      "teamId": 64,
-      "teamName": "Liverpool FC"
     },
     "gonzalogarcia": {
       "name": "Gonzalo García",
@@ -811,7 +811,7 @@
     "conorgallagher": {
       "name": "Conor Gallagher",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -972,7 +972,7 @@
     "omarmarmoush": {
       "name": "Omar Marmoush",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1007,7 +1007,7 @@
     "mathystel": {
       "name": "Mathys Tel",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1042,7 +1042,7 @@
     "archiegray": {
       "name": "Archie Gray",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1070,7 +1070,7 @@
     "alexismacallister": {
       "name": "Alexis Mac Allister",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
@@ -1140,7 +1140,7 @@
     "riongumoha": {
       "name": "Rio Ngumoha",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
@@ -1175,7 +1175,7 @@
     "bradleybarcola": {
       "name": "Bradley Barcola",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
@@ -1203,7 +1203,7 @@
     "lucasbergvall": {
       "name": "Lucas Bergvall",
       "goals": 1,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1252,7 +1252,7 @@
     "mohammedkudus": {
       "name": "Mohammed Kudus",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1291,6 +1291,20 @@
       "teamId": 67,
       "teamName": "Newcastle United FC"
     },
+    "danieljames": {
+      "name": "Daniel James",
+      "goals": 1,
+      "playedMatches": 12,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
+    },
+    "ilyasansah": {
+      "name": "Ilyas Ansah",
+      "goals": 1,
+      "playedMatches": 5,
+      "teamId": 322,
+      "teamName": "Hull City AFC"
+    },
     "antoniosilva": {
       "name": "Antonio Silva",
       "goals": 1,
@@ -1327,8 +1341,8 @@
     },
     "64": {
       "name": "Liverpool FC",
-      "playedGames": 15,
-      "gamesRemaining": 23
+      "playedGames": 16,
+      "gamesRemaining": 22
     },
     "65": {
       "name": "Manchester City FC",
@@ -1352,8 +1366,8 @@
     },
     "73": {
       "name": "Tottenham Hotspur FC",
-      "playedGames": 15,
-      "gamesRemaining": 23
+      "playedGames": 16,
+      "gamesRemaining": 22
     },
     "322": {
       "name": "Hull City AFC",
@@ -1402,6 +1416,16 @@
     }
   },
   "recentGoals": [
+    {
+      "player": "Cody Gakpo",
+      "teamName": "Liverpool FC",
+      "delta": 2,
+      "goalsAfter": 3,
+      "opponent": "Leeds United FC",
+      "isHome": true,
+      "matchDate": "2026-12-12T15:00:00Z",
+      "detectedAt": "2026-12-19T20:40:37.353Z"
+    },
     {
       "player": "Harvey Barnes",
       "teamName": "Newcastle United FC",
@@ -1511,16 +1535,6 @@
       "isHome": true,
       "matchDate": "2026-11-22T16:30:00Z",
       "detectedAt": "2026-11-22T22:55:13.649Z"
-    },
-    {
-      "player": "Noah Okafor",
-      "teamName": "Leeds United FC",
-      "delta": 2,
-      "goalsAfter": 4,
-      "opponent": "Chelsea FC",
-      "isHome": false,
-      "matchDate": "2026-11-21T15:00:00Z",
-      "detectedAt": "2026-11-21T22:31:42.690Z"
     }
   ]
 }
