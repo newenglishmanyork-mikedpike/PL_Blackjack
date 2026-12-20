@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T16:28:43.532Z",
+  "updatedAt": "2026-12-20T20:52:08.019Z",
   "season": "2026",
-  "scorersReturned": 192,
+  "scorersReturned": 194,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -45,12 +45,26 @@
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
+    "brunofernandes": {
+      "name": "Bruno Fernandes",
+      "goals": 7,
+      "playedMatches": 16,
+      "teamId": 66,
+      "teamName": "Manchester United FC"
+    },
     "olivermcburnie": {
       "name": "Oliver McBurnie",
       "goals": 7,
       "playedMatches": 14,
       "teamId": 322,
       "teamName": "Hull City AFC"
+    },
+    "kaihavertz": {
+      "name": "Kai Havertz",
+      "goals": 6,
+      "playedMatches": 16,
+      "teamId": 57,
+      "teamName": "Arsenal FC"
     },
     "marcustavernier": {
       "name": "Marcus Tavernier",
@@ -87,13 +101,6 @@
       "teamId": 1044,
       "teamName": "AFC Bournemouth"
     },
-    "kaihavertz": {
-      "name": "Kai Havertz",
-      "goals": 5,
-      "playedMatches": 16,
-      "teamId": 57,
-      "teamName": "Arsenal FC"
-    },
     "martinodegaard": {
       "name": "Martin Ødegaard",
       "goals": 5,
@@ -121,13 +128,6 @@
       "playedMatches": 15,
       "teamId": 65,
       "teamName": "Manchester City FC"
-    },
-    "brunofernandes": {
-      "name": "Bruno Fernandes",
-      "goals": 5,
-      "playedMatches": 16,
-      "teamId": 66,
-      "teamName": "Manchester United FC"
     },
     "bryanmbeumo": {
       "name": "Bryan Mbeumo",
@@ -1346,13 +1346,27 @@
       "playedMatches": 13,
       "teamId": 71,
       "teamName": "Sunderland AFC"
+    },
+    "christostzolis": {
+      "name": "Christos Tzolis",
+      "goals": 1,
+      "playedMatches": 13,
+      "teamId": 57,
+      "teamName": "Arsenal FC"
+    },
+    "pierohincapie": {
+      "name": "Piero Hincapié",
+      "goals": 1,
+      "playedMatches": 15,
+      "teamId": 57,
+      "teamName": "Arsenal FC"
     }
   },
   "teams": {
     "57": {
       "name": "Arsenal FC",
-      "playedGames": 15,
-      "gamesRemaining": 23
+      "playedGames": 16,
+      "gamesRemaining": 22
     },
     "58": {
       "name": "Aston Villa FC",
@@ -1386,8 +1400,8 @@
     },
     "66": {
       "name": "Manchester United FC",
-      "playedGames": 15,
-      "gamesRemaining": 23
+      "playedGames": 16,
+      "gamesRemaining": 22
     },
     "67": {
       "name": "Newcastle United FC",
