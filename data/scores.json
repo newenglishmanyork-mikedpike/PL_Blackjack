@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:43:57.328Z",
+  "updatedAt": "2026-12-21T23:53:26.507Z",
   "season": "2026",
   "scorersReturned": 194,
   "players": {
@@ -20,7 +20,7 @@
     "nicolasjackson": {
       "name": "Nicolas Jackson",
       "goals": 9,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -30,6 +30,13 @@
       "playedMatches": 16,
       "teamId": 67,
       "teamName": "Newcastle United FC"
+    },
+    "alysson": {
+      "name": "Alysson",
+      "goals": 8,
+      "playedMatches": 15,
+      "teamId": 58,
+      "teamName": "Aston Villa FC"
     },
     "thiernobarry": {
       "name": "Thierno Barry",
@@ -76,7 +83,7 @@
     "morganrogers": {
       "name": "Morgan Rogers",
       "goals": 6,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
@@ -86,13 +93,6 @@
       "playedMatches": 16,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
-    },
-    "alysson": {
-      "name": "Alysson",
-      "goals": 6,
-      "playedMatches": 14,
-      "teamId": 58,
-      "teamName": "Aston Villa FC"
     },
     "evanilson": {
       "name": "Evanilson",
@@ -118,7 +118,7 @@
     "joaopedro": {
       "name": "João Pedro",
       "goals": 5,
-      "playedMatches": 6,
+      "playedMatches": 7,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
@@ -160,7 +160,7 @@
     "colepalmer": {
       "name": "Cole Palmer",
       "goals": 4,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
@@ -300,7 +300,7 @@
     "pedroneto": {
       "name": "Pedro Neto",
       "goals": 3,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
@@ -356,7 +356,7 @@
     "johanmanzambi": {
       "name": "Johan Manzambi",
       "goals": 3,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -517,14 +517,14 @@
     "jordanhenderson": {
       "name": "Jordan Henderson",
       "goals": 2,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
     "johnmcginn": {
       "name": "John McGinn",
       "goals": 2,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -601,7 +601,7 @@
     "joaogomes": {
       "name": "João Gomes",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -615,21 +615,21 @@
     "levicolwill": {
       "name": "Levi Colwill",
       "goals": 2,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
     "estevao": {
       "name": "Estevao",
       "goals": 2,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
     "brianmadjo": {
       "name": "Brian Madjo",
       "goals": 2,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -727,7 +727,7 @@
     "romeolavia": {
       "name": "Romeo Lavia",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
@@ -811,7 +811,7 @@
     "emilianobuendia": {
       "name": "Emiliano Buendía",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -1217,7 +1217,7 @@
     "moisescaicedo": {
       "name": "Moisés Caicedo",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 61,
       "teamName": "Chelsea FC"
     },
@@ -1231,7 +1231,7 @@
     "ibrahimmbaye": {
       "name": "Ibrahim M'Baye",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -1370,13 +1370,13 @@
     },
     "58": {
       "name": "Aston Villa FC",
-      "playedGames": 15,
-      "gamesRemaining": 23
+      "playedGames": 16,
+      "gamesRemaining": 22
     },
     "61": {
       "name": "Chelsea FC",
-      "playedGames": 15,
-      "gamesRemaining": 23
+      "playedGames": 16,
+      "gamesRemaining": 22
     },
     "62": {
       "name": "Everton FC",
