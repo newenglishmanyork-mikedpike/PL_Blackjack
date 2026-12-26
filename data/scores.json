@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:41:48.794Z",
+  "updatedAt": "2026-12-26T12:03:26.512Z",
   "season": "2026",
   "scorersReturned": 194,
   "players": {
@@ -13,14 +13,14 @@
     "dominiccalvertlewin": {
       "name": "Dominic Calvert-Lewin",
       "goals": 9,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
     "nicolasjackson": {
       "name": "Nicolas Jackson",
       "goals": 9,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -195,7 +195,7 @@
     "noahokafor": {
       "name": "Noah Okafor",
       "goals": 4,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -356,7 +356,7 @@
     "johanmanzambi": {
       "name": "Johan Manzambi",
       "goals": 3,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -461,7 +461,7 @@
     "jaydenbogle": {
       "name": "Jayden Bogle",
       "goals": 2,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -524,7 +524,7 @@
     "johnmcginn": {
       "name": "John McGinn",
       "goals": 2,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -587,7 +587,7 @@
     "seanlongstaff": {
       "name": "Sean Longstaff",
       "goals": 2,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -629,7 +629,7 @@
     "brianmadjo": {
       "name": "Brian Madjo",
       "goals": 2,
-      "playedMatches": 10,
+      "playedMatches": 11,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -811,7 +811,7 @@
     "emilianobuendia": {
       "name": "Emiliano Buendía",
       "goals": 1,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -853,7 +853,7 @@
     "jamesjustin": {
       "name": "James Justin",
       "goals": 1,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -1231,7 +1231,7 @@
     "ibrahimmbaye": {
       "name": "Ibrahim M'Baye",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 58,
       "teamName": "Aston Villa FC"
     },
@@ -1301,7 +1301,7 @@
     "danieljames": {
       "name": "Daniel James",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
