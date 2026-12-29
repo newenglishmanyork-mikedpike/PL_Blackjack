@@ -1,14 +1,21 @@
 {
-  "updatedAt": "2026-12-29T14:08:59.198Z",
+  "updatedAt": "2026-12-29T22:55:41.841Z",
   "season": "2026",
-  "scorersReturned": 199,
+  "scorersReturned": 200,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
       "goals": 16,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 65,
       "teamName": "Manchester City FC"
+    },
+    "dominiccalvertlewin": {
+      "name": "Dominic Calvert-Lewin",
+      "goals": 10,
+      "playedMatches": 18,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     },
     "nicolasjackson": {
       "name": "Nicolas Jackson",
@@ -16,13 +23,6 @@
       "playedMatches": 16,
       "teamId": 58,
       "teamName": "Aston Villa FC"
-    },
-    "dominiccalvertlewin": {
-      "name": "Dominic Calvert-Lewin",
-      "goals": 9,
-      "playedMatches": 17,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
     },
     "joaopedro": {
       "name": "João Pedro",
@@ -55,7 +55,7 @@
     "thiernobarry": {
       "name": "Thierno Barry",
       "goals": 7,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -97,7 +97,14 @@
     "pascalgross": {
       "name": "Pascal Groß",
       "goals": 6,
-      "playedMatches": 17,
+      "playedMatches": 18,
+      "teamId": 397,
+      "teamName": "Brighton & Hove Albion FC"
+    },
+    "charalamposkostoulas": {
+      "name": "Charalampos Kostoulas",
+      "goals": 6,
+      "playedMatches": 18,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
@@ -125,14 +132,14 @@
     "jackhinshelwood": {
       "name": "Jack Hinshelwood",
       "goals": 5,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
     "rayancherki": {
       "name": "Rayan Cherki",
       "goals": 5,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -150,17 +157,10 @@
       "teamId": 351,
       "teamName": "Nottingham Forest FC"
     },
-    "charalamposkostoulas": {
-      "name": "Charalampos Kostoulas",
-      "goals": 5,
-      "playedMatches": 17,
-      "teamId": 397,
-      "teamName": "Brighton & Hove Albion FC"
-    },
     "jamesmaddison": {
       "name": "James Maddison",
       "goals": 5,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -174,7 +174,7 @@
     "kiernandewsburyhall": {
       "name": "Kiernan Dewsbury Hall",
       "goals": 4,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -202,21 +202,21 @@
     "mohamedbelloumi": {
       "name": "Mohamed Belloumi",
       "goals": 4,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
     "yasinayari": {
       "name": "Yasin Ayari",
       "goals": 4,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
     "noahokafor": {
       "name": "Noah Okafor",
       "goals": 4,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -230,7 +230,7 @@
     "diegogomez": {
       "name": "Diego Gómez",
       "goals": 4,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
@@ -261,6 +261,13 @@
       "playedMatches": 16,
       "teamId": 349,
       "teamName": "Ipswich Town FC"
+    },
+    "antonstach": {
+      "name": "Anton Stach",
+      "goals": 3,
+      "playedMatches": 16,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     },
     "vitalyjanelt": {
       "name": "Vitaly Janelt",
@@ -363,7 +370,7 @@
     "enzofernandez": {
       "name": "Enzo Fernández",
       "goals": 3,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -433,7 +440,7 @@
     "maximdecuyper": {
       "name": "Maxim De Cuyper",
       "goals": 2,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
@@ -468,7 +475,7 @@
     "jaydenbogle": {
       "name": "Jayden Bogle",
       "goals": 2,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -510,16 +517,23 @@
     "janpaulvanhecke": {
       "name": "Jan Paul van Hecke",
       "goals": 2,
-      "playedMatches": 16,
+      "playedMatches": 17,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
     "antoinesemenyo": {
       "name": "Antoine Semenyo",
       "goals": 2,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 65,
       "teamName": "Manchester City FC"
+    },
+    "jamesjustin": {
+      "name": "James Justin",
+      "goals": 2,
+      "playedMatches": 18,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     },
     "jordanhenderson": {
       "name": "Jordan Henderson",
@@ -545,14 +559,14 @@
     "dominicsolanke": {
       "name": "Dominic Solanke",
       "goals": 2,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
     "jeremydoku": {
       "name": "Jeremy Doku",
       "goals": 2,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -562,6 +576,13 @@
       "playedMatches": 17,
       "teamId": 57,
       "teamName": "Arsenal FC"
+    },
+    "omarmarmoush": {
+      "name": "Omar Marmoush",
+      "goals": 2,
+      "playedMatches": 17,
+      "teamId": 73,
+      "teamName": "Tottenham Hotspur FC"
     },
     "julioenciso": {
       "name": "Julio Enciso",
@@ -622,7 +643,7 @@
     "seanlongstaff": {
       "name": "Sean Longstaff",
       "goals": 2,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -678,7 +699,7 @@
     "semiajayi": {
       "name": "Semi Ajayi",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -688,13 +709,6 @@
       "playedMatches": 14,
       "teamId": 322,
       "teamName": "Hull City AFC"
-    },
-    "antonstach": {
-      "name": "Anton Stach",
-      "goals": 1,
-      "playedMatches": 15,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
     },
     "michaelkayode": {
       "name": "Michael Kayode",
@@ -706,14 +720,14 @@
     "marcguehi": {
       "name": "Marc Guéhi",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
     "joskogvardiol": {
       "name": "Joško Gvardiol",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -734,7 +748,7 @@
     "jamestarkowski": {
       "name": "James Tarkowski",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -776,7 +790,7 @@
     "lukavuskovic": {
       "name": "Luka Vušković",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
@@ -797,7 +811,7 @@
     "tyriquegeorge": {
       "name": "Tyrique George",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -811,7 +825,7 @@
     "ainsleymaitlandniles": {
       "name": "Ainsley Maitland-Niles",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -846,14 +860,14 @@
     "conorgallagher": {
       "name": "Conor Gallagher",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
     "chemaandres": {
       "name": "Chema Andrés",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
@@ -867,7 +881,7 @@
     "mohamedcho": {
       "name": "Mohamed Cho",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -877,13 +891,6 @@
       "playedMatches": 17,
       "teamId": 1076,
       "teamName": "Coventry City FC"
-    },
-    "jamesjustin": {
-      "name": "James Justin",
-      "goals": 1,
-      "playedMatches": 17,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
     },
     "riccardocalafiori": {
       "name": "Riccardo Calafiori",
@@ -895,7 +902,7 @@
     "jaouenhadjam": {
       "name": "Jaouen Hadjam",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
@@ -930,7 +937,7 @@
     "joegelhardt": {
       "name": "Joe Gelhardt",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -986,7 +993,7 @@
     "philfoden": {
       "name": "Phil Foden",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 16,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -997,17 +1004,10 @@
       "teamId": 349,
       "teamName": "Ipswich Town FC"
     },
-    "omarmarmoush": {
-      "name": "Omar Marmoush",
-      "goals": 1,
-      "playedMatches": 16,
-      "teamId": 73,
-      "teamName": "Tottenham Hotspur FC"
-    },
     "bendavies": {
       "name": "Ben Davies",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1035,7 +1035,7 @@
     "mathystel": {
       "name": "Mathys Tel",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1070,7 +1070,7 @@
     "archiegray": {
       "name": "Archie Gray",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1119,7 +1119,7 @@
     "elliotanderson": {
       "name": "Elliot Anderson",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -1133,7 +1133,7 @@
     "lucawilliamsbarnett": {
       "name": "Luca Williams-Barnett",
       "goals": 1,
-      "playedMatches": 11,
+      "playedMatches": 12,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1154,14 +1154,14 @@
     "sorbathomas": {
       "name": "Sorba Thomas",
       "goals": 1,
-      "playedMatches": 14,
+      "playedMatches": 15,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
     "reganslater": {
       "name": "Regan Slater",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -1196,7 +1196,7 @@
     "jakeobrien": {
       "name": "Jake O'Brien",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1210,7 +1210,7 @@
     "lucasbergvall": {
       "name": "Lucas Bergvall",
       "goals": 1,
-      "playedMatches": 12,
+      "playedMatches": 13,
       "teamId": 73,
       "teamName": "Tottenham Hotspur FC"
     },
@@ -1266,7 +1266,7 @@
     "ilimanndiaye": {
       "name": "Iliman Ndiaye",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 65,
       "teamName": "Manchester City FC"
     },
@@ -1280,7 +1280,7 @@
     "tylerdibling": {
       "name": "Tyler Dibling",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1301,14 +1301,14 @@
     "danieljames": {
       "name": "Daniel James",
       "goals": 1,
-      "playedMatches": 13,
+      "playedMatches": 14,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
     "ilyasansah": {
       "name": "Ilyas Ansah",
       "goals": 1,
-      "playedMatches": 6,
+      "playedMatches": 7,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -1322,14 +1322,14 @@
     "yankubahminteh": {
       "name": "Yankubah Minteh",
       "goals": 1,
-      "playedMatches": 9,
+      "playedMatches": 10,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
     },
     "harrisonarmstrong": {
       "name": "Harrison Armstrong",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1371,7 +1371,7 @@
     "johnegan": {
       "name": "John Egan",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 18,
       "teamId": 322,
       "teamName": "Hull City AFC"
     },
@@ -1395,6 +1395,13 @@
       "playedMatches": 12,
       "teamId": 354,
       "teamName": "Crystal Palace FC"
+    },
+    "nicoelvedi": {
+      "name": "Nico Elvedi",
+      "goals": 1,
+      "playedMatches": 17,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     }
   },
   "teams": {
@@ -1415,8 +1422,8 @@
     },
     "62": {
       "name": "Everton FC",
-      "playedGames": 17,
-      "gamesRemaining": 21
+      "playedGames": 18,
+      "gamesRemaining": 20
     },
     "63": {
       "name": "Fulham FC",
@@ -1430,8 +1437,8 @@
     },
     "65": {
       "name": "Manchester City FC",
-      "playedGames": 17,
-      "gamesRemaining": 21
+      "playedGames": 18,
+      "gamesRemaining": 20
     },
     "66": {
       "name": "Manchester United FC",
@@ -1450,18 +1457,18 @@
     },
     "73": {
       "name": "Tottenham Hotspur FC",
-      "playedGames": 17,
-      "gamesRemaining": 21
+      "playedGames": 18,
+      "gamesRemaining": 20
     },
     "322": {
       "name": "Hull City AFC",
-      "playedGames": 17,
-      "gamesRemaining": 21
+      "playedGames": 18,
+      "gamesRemaining": 20
     },
     "341": {
       "name": "Leeds United FC",
-      "playedGames": 17,
-      "gamesRemaining": 21
+      "playedGames": 18,
+      "gamesRemaining": 20
     },
     "349": {
       "name": "Ipswich Town FC",
@@ -1480,8 +1487,8 @@
     },
     "397": {
       "name": "Brighton & Hove Albion FC",
-      "playedGames": 17,
-      "gamesRemaining": 21
+      "playedGames": 18,
+      "gamesRemaining": 20
     },
     "402": {
       "name": "Brentford FC",
