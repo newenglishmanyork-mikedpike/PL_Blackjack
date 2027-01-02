@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T22:58:33.245Z",
+  "updatedAt": "2027-01-02T03:56:36.256Z",
   "season": "2026",
-  "scorersReturned": 207,
+  "scorersReturned": 206,
   "players": {
     "erlinghaaland": {
       "name": "Erling Haaland",
@@ -12,8 +12,8 @@
     },
     "dominiccalvertlewin": {
       "name": "Dominic Calvert-Lewin",
-      "goals": 11,
-      "playedMatches": 19,
+      "goals": 10,
+      "playedMatches": 18,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -62,7 +62,7 @@
     "thiernobarry": {
       "name": "Thierno Barry",
       "goals": 7,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -157,13 +157,6 @@
       "teamId": 66,
       "teamName": "Manchester United FC"
     },
-    "noahokafor": {
-      "name": "Noah Okafor",
-      "goals": 5,
-      "playedMatches": 16,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
-    },
     "jackrudoni": {
       "name": "Jack Rudoni",
       "goals": 5,
@@ -188,7 +181,7 @@
     "kiernandewsburyhall": {
       "name": "Kiernan Dewsbury Hall",
       "goals": 4,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -240,6 +233,13 @@
       "playedMatches": 17,
       "teamId": 397,
       "teamName": "Brighton & Hove Albion FC"
+    },
+    "noahokafor": {
+      "name": "Noah Okafor",
+      "goals": 4,
+      "playedMatches": 15,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     },
     "thiago": {
       "name": "Thiago",
@@ -293,7 +293,7 @@
     "antonstach": {
       "name": "Anton Stach",
       "goals": 3,
-      "playedMatches": 17,
+      "playedMatches": 16,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -444,13 +444,6 @@
       "teamId": 64,
       "teamName": "Liverpool FC"
     },
-    "seanlongstaff": {
-      "name": "Sean Longstaff",
-      "goals": 3,
-      "playedMatches": 19,
-      "teamId": 341,
-      "teamName": "Leeds United FC"
-    },
     "moisescaicedo": {
       "name": "Moisés Caicedo",
       "goals": 3,
@@ -517,7 +510,7 @@
     "jaydenbogle": {
       "name": "Jayden Bogle",
       "goals": 2,
-      "playedMatches": 18,
+      "playedMatches": 17,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -559,7 +552,7 @@
     "jamesjustin": {
       "name": "James Justin",
       "goals": 2,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -653,6 +646,13 @@
       "playedMatches": 18,
       "teamId": 57,
       "teamName": "Arsenal FC"
+    },
+    "seanlongstaff": {
+      "name": "Sean Longstaff",
+      "goals": 2,
+      "playedMatches": 18,
+      "teamId": 341,
+      "teamName": "Leeds United FC"
     },
     "callumwilson": {
       "name": "Callum Wilson",
@@ -776,7 +776,7 @@
     "jamestarkowski": {
       "name": "James Tarkowski",
       "goals": 1,
-      "playedMatches": 16,
+      "playedMatches": 15,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -839,7 +839,7 @@
     "tyriquegeorge": {
       "name": "Tyrique George",
       "goals": 1,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -853,7 +853,7 @@
     "ainsleymaitlandniles": {
       "name": "Ainsley Maitland-Niles",
       "goals": 1,
-      "playedMatches": 17,
+      "playedMatches": 16,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1224,7 +1224,7 @@
     "jakeobrien": {
       "name": "Jake O'Brien",
       "goals": 1,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1301,7 +1301,7 @@
     "tylerdibling": {
       "name": "Tyler Dibling",
       "goals": 1,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1322,7 +1322,7 @@
     "danieljames": {
       "name": "Daniel James",
       "goals": 1,
-      "playedMatches": 15,
+      "playedMatches": 14,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -1350,7 +1350,7 @@
     "harrisonarmstrong": {
       "name": "Harrison Armstrong",
       "goals": 1,
-      "playedMatches": 19,
+      "playedMatches": 18,
       "teamId": 62,
       "teamName": "Everton FC"
     },
@@ -1399,7 +1399,7 @@
     "nicoelvedi": {
       "name": "Nico Elvedi",
       "goals": 1,
-      "playedMatches": 18,
+      "playedMatches": 17,
       "teamId": 341,
       "teamName": "Leeds United FC"
     },
@@ -1444,13 +1444,6 @@
       "playedMatches": 18,
       "teamId": 64,
       "teamName": "Liverpool FC"
-    },
-    "carlosalcaraz": {
-      "name": "Carlos Alcaraz",
-      "goals": 1,
-      "playedMatches": 19,
-      "teamId": 62,
-      "teamName": "Everton FC"
     }
   },
   "teams": {
